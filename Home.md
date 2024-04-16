@@ -1,3 +1,0 @@
-# Redmi
-# Poco
-# Oppo
