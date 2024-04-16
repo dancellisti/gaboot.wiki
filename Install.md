@@ -1,0 +1,1 @@
+sudo apt install zsh-autosuggestions zsh-syntax-highlighting zsh
